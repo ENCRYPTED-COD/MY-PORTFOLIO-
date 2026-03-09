@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aniket | Full Stack Developer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Custom Cosmic Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+    <div id="cursor-particles"></div>
+
+    <!-- Loading Screen -->
+    <div id="loader">
+        <div class="loader-content">
+            <div class="spinner"></div>
+            <p>Initializing the Universe...</p>
+        </div>
+    </div>
+
+    <!-- 3D Galaxy Canvas -->
+    <canvas id="galaxy"></canvas>
+
+    <!-- UI Overlay for Cosmic Atmosphere -->
+    <div class="cosmic-fog"></div>
+
+    <!-- Main Content -->
+    <main class="content-wrapper" id="main-content">
+
+        <!-- SECTION 1 — HERO -->
+        <section id="hero" class="section hero-section reveal">
+            <div class="glass-container hero-content">
+                <h1 class="name-title">Aniket</h1>
+                <h2 class="subtitle">Full Stack Developer | Java & MERN Stack Enthusiast</h2>
+                <p class="tagline">Building intelligent systems, computer vision applications, and modern web platforms.</p>
+                <div class="button-group">
+                    <a href="#projects" class="btn glow-btn">
+                        <span>View Projects</span>
+                    </a>
+                    <a href="#contact" class="btn outline-btn">
+                        <span>Contact Me</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2 — ABOUT ME -->
+        <section id="about" class="section reveal">
+            <div class="glass-card full-width-card floated">
+                <h2 class="section-title">About Me</h2>
+                <p class="about-text">
+                    I am a passionate developer focused on building efficient and intelligent software systems.
+                    My interests include full-stack web development, computer vision, and cybersecurity.
+                    I enjoy solving real-world problems using technology and continuously learning modern tools and frameworks.
+                </p>
+            </div>
+        </section>
+
+        <!-- SECTION 3 — SKILLS -->
+        <section id="skills" class="section reveal skills-section">
+            <div class="skills-planet-container">
+                <div class="floating-planet"></div>
+            </div>
+            <div class="skills-grid">
+                <div class="glass-card skill-card glow-hover">
+                    <h3>Languages</h3>
+                    <ul>
+                        <li>Java</li>
+                        <li>JavaScript</li>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                    </ul>
+                </div>
+                <div class="glass-card skill-card glow-hover">
+                    <h3>Technologies</h3>
+                    <ul>
+                        <li>MERN Stack</li>
+                        <li>OpenCV</li>
+                        <li>Computer Vision</li>
+                    </ul>
+                </div>
+                <div class="glass-card skill-card glow-hover">
+                    <h3>Tools</h3>
+                    <ul>
+                        <li>Git</li>
+                        <li>GitHub</li>
+                        <li>VS Code</li>
+                        <li>Cisco Packet Tracer</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4 — PROJECTS -->
+        <section id="projects" class="section reveal projects-section">
+            <h2 class="section-title text-center">Projects</h2>
+            <div class="projects-grid">
+                <div class="glass-card project-card hover-lift">
+                    <div class="project-content">
+                        <h3>Project 1</h3>
+                        <h4>Student Management System</h4>
+                        <p>A Java-based application designed to manage student records efficiently. The system uses object-oriented programming principles and file-based storage to maintain student data. It allows managing, updating, and retrieving student information using Excel file handling.</p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">Java</span>
+                            <span class="tech-tag">OOP</span>
+                            <span class="tech-tag">File Handling</span>
+                            <span class="tech-tag">Excel Storage</span>
+                            <span class="tech-tag">VS Code</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card project-card hover-lift">
+                    <div class="project-content">
+                        <h3>Project 2</h3>
+                        <h4>Face Detection System</h4>
+                        <p>A computer vision application that detects human faces in real-time using OpenCV and the Haar Cascade algorithm. The system captures video frames from a webcam, converts them to grayscale, and detects faces using trained classifiers.</p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">Java</span>
+                            <span class="tech-tag">OpenCV</span>
+                            <span class="tech-tag">Haar Cascade</span>
+                            <span class="tech-tag">Image Processing</span>
+                            <span class="tech-tag">Webcam Init</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 5 — EXPERIENCE -->
+        <section id="experience" class="section reveal experience-section">
+            <div class="glass-card experience-card cyber-grid hover-glow-border">
+                <div class="cyber-nodes"></div>
+                <h2>Experience</h2>
+                <h3>Cisco Cybersecurity Internship</h3>
+                <p class="exp-desc">
+                    Completed a cybersecurity internship where I gained practical experience in network security concepts using Cisco Packet Tracer. I studied cyber threats, vulnerabilities, and network defense strategies through simulation-based labs.
+                </p>
+                <div class="learnings">
+                    <h4>Key Learnings:</h4>
+                    <ul>
+                        <li>Network security fundamentals</li>
+                        <li>Threat detection and mitigation</li>
+                        <li>Packet Tracer network simulations</li>
+                        <li>Understanding cyber attacks and defense mechanisms</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 6 — CONTACT -->
+        <section id="contact" class="section reveal contact-section">
+            <div class="glass-card contact-card comms-station">
+                <h2 class="section-title">Contact</h2>
+                <div class="contact-links">
+                    <a href="http://www.linkedin.com/in/aniket-aniket-0b4532352" target="_blank" class="glass-bubble glow-hover">LinkedIn</a>
+                    <a href="https://github.com/ENCRYPTED-COD" target="_blank" class="glass-bubble glow-hover">GitHub</a>
+                    <a href="mailto:aniketrisikil@gmail.com" class="glass-bubble glow-hover">Email</a>
+                    <a href="tel:9050991129" class="glass-bubble glow-hover">Phone: 9050991129</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Three.js Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
